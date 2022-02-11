@@ -1,13 +1,11 @@
-# 1.Rules
 
-
-## 1.1.Git Flow
+# 1.Git Flow
 ```
 1. 페이지단위 작업에 대한 이슈를 생성한다.
 2. Feature branch를 생성한다.
 3. Add - Commit - Push - Pull Request - Merge의 과정을 거친다.
    i. Merge 중 문제가 생기면 회의시간을 이용해 해결한다.
-4. `main` ←(pr) `dev` ←(pr) `feat/페이지명` ←(pr) `feat/페이지명/기능_아이디`
+4. main ←(pr) dev ←(pr) feat/페이지명 ←(pr) feat/페이지명/기능_아이디
 5. pr 은 마지막에 확인한 사람이 merge하기 → 브랜치도 삭제
 6. 종료된 Issue와 Pull request의 Label과 Project를 관리한다.
 ```
@@ -24,7 +22,7 @@
 <br/>  
 <br/> 
 
-## 2.branch 예시
+# 2.branch 예시
 ```
 main
   │ 
