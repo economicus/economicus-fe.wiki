@@ -1,5 +1,20 @@
+# 1.Git Commit Convention
 
-# 1.Git Flow
+- `feat` : 새로운 기능 추가
+- `fix` : 버그 수정
+- `docs` : 문서 수정
+- `style` : 코드 포맷팅
+- `refactor` : 코드 리팩토링
+- `test` : 테스트 코드 관련
+- `build` : npm 관련
+- `ci` : Changes to our CI configuration files and scripts (example scopes: Travis, Circle, BrowserStack, SauceLabs)
+- `perf` : 성능 향상
+- `chore` : 빌드 업무 수정, 패키지 매니저 수정
+
+<br/>  
+
+# 2.Git Branch
+## 2.1.Git Flow
 ```
 1. 페이지단위 작업에 대한 이슈를 생성한다.
 2. Feature branch를 생성한다.
@@ -20,9 +35,8 @@
 - `hotfix` : main의 하위 브랜치. main 브랜치에서 발생한 버그를 수정하고 main과 동기화
 
 <br/>  
-<br/> 
 
-# 2.branch 예시
+## 2.2.branch 예시
 ```
 main
   │ 
