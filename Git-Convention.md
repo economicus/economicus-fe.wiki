@@ -1,4 +1,4 @@
-# 1.Git Commit
+# 1. Commit
 
 - `feat` : 새로운 기능 추가
 - `fix` : 버그 수정
@@ -13,8 +13,8 @@
 
 <br/>  
 
-# 2.Git Branch
-## 2.1.Git Flow
+# 2. Branch
+## 2.1. git-flow
 ```
 1. 페이지단위 작업에 대한 이슈를 생성한다.
 2. Feature branch를 생성한다.
@@ -36,7 +36,7 @@
 
 <br/>  
 
-## 2.2.branch 예시
+## 2.2. branch 예시
 ```
 main
   │ 
