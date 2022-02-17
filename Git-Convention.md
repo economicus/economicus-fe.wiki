@@ -29,7 +29,7 @@
 - `main` : 라이브 서버에 제품으로 출시되는 브랜치.
 - `dev` : main의 하위 브랜치. 개발을 주로 하는 브랜치.
 - `feat/페이지명` :  dev의 하위 브랜치. 개발하는 페이지 단위.
-- `feat/페이지명/기능_아이디` : feat/페이지명의 하위 브랜치. 개발하는 기능 단위.
+- `페이지명/기능_아이디` : feat/페이지명의 하위 브랜치. 개발하는 기능 단위.
 - `release` : main의 하위 브랜치. 다음 버전 출시를 준비하는 브랜치.
   dev 브랜치를 release 브랜치로 옮긴 후 QA, 테스트를 진행하고 main, dev 와 동기화
 - `hotfix` : main의 하위 브랜치. main 브랜치에서 발생한 버그를 수정하고 main과 동기화
@@ -43,15 +43,15 @@ main
   │── dev
   │    │ 
   │    │── feat/QuantLabPage
-  │    │       │── feat/QuantLabPage/checkBox_youjeon
-  │    │       │── feat/QuantLabPage/sider_mher
+  │    │       │── QuantLabPage/checkBox_youjeon
+  │    │       │── QuantLabPage/sider_mher
   │    │       └── ...
   │    │── feat/MainPage
-  │    │       │── feat/MainPage/header_ji-kim
-  │    │       │── feat/MainPage/grahpList_gmoon
+  │    │       │── MainPage/header_ji-kim
+  │    │       │── MainPage/grahpList_gmoon
   │    │       └── ...
   │    └── feat/LoginPage
-  │            │── feat/LoginPage/loginForm_jinukim
+  │            │── LoginPage/loginForm_jinukim
   │            └── ... 
   │        
   │── release/ver_1.0_test
