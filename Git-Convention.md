@@ -20,7 +20,7 @@
 2. Feature branch를 생성한다.
 3. Add - Commit - Push - Pull Request - Merge의 과정을 거친다.
    i. Merge 중 문제가 생기면 회의시간을 이용해 해결한다.
-4. main ←(pr) dev ←(pr) feat/페이지명 ←(pr) feat/페이지명/기능_아이디
+4. main ←(pr) dev ←(pr) 페이지명/기능_아이디
 5. pr 은 마지막에 확인한 사람이 merge하기 → 브랜치도 삭제
 6. 종료된 Issue와 Pull request의 Label과 Project를 관리한다.
 ```
@@ -28,8 +28,7 @@
 
 - `main` : 라이브 서버에 제품으로 출시되는 브랜치.
 - `dev` : main의 하위 브랜치. 개발을 주로 하는 브랜치.
-- `feat/페이지명` :  dev의 하위 브랜치. 개발하는 페이지 단위.
-- `페이지명/기능_아이디` : feat/페이지명의 하위 브랜치. 개발하는 기능 단위.
+- `페이지명/기능_아이디` : dev의 하위 브랜치. 개발하는 기능 단위.
 - `release` : main의 하위 브랜치. 다음 버전 출시를 준비하는 브랜치.
   dev 브랜치를 release 브랜치로 옮긴 후 QA, 테스트를 진행하고 main, dev 와 동기화
 - `hotfix` : main의 하위 브랜치. main 브랜치에서 발생한 버그를 수정하고 main과 동기화
