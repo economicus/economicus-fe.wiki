@@ -41,17 +41,11 @@ main
   │ 
   │── dev
   │    │ 
-  │    │── feat/QuantLabPage
-  │    │       │── QuantLabPage/checkBox_youjeon
-  │    │       │── QuantLabPage/sider_mher
-  │    │       └── ...
-  │    │── feat/MainPage
-  │    │       │── MainPage/header_ji-kim
-  │    │       │── MainPage/grahpList_gmoon
-  │    │       └── ...
-  │    └── feat/LoginPage
-  │            │── LoginPage/loginForm_jinukim
-  │            └── ... 
+  │    │── QuantLabPage/checkBox_youjeon    
+  │    │── MainPage/header_ji-kim
+  │    │── MainPage/grahpList_gmoon
+  │    │── LoginPage/loginForm_jinukim
+  │    └── ... 
   │        
   │── release/ver_1.0_test
   │    
